@@ -1,0 +1,369 @@
+
+<!-- phone screen dimentions: 385 -->
+<!-- iPad dimentions: 852 -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Final Project</title>
+    <link rel="icon" type="image/x-icon" href="images/WebsiteLogo.png">
+    <link rel="stylesheet" href="final.css">
+    <script type="module" src="final.js" defer></script>
+</head>
+<body>
+    <h1 id="Title">Kingdom Hearts Item Collection Guide</h1>
+    <!-- see if you can add a toggle for synthesis and collectables -->
+    <label for="collectionSelect">Select which item you want to look at.</label>
+    <select name="collectionSelect" id="collectionSelect">
+        <option value="default">Select a category</option>
+        <option value="treasure">Treasure</option>
+        <option value="trinities">Trinities</option>
+        <option value="puppies">Puppies</option>
+    </select>
+
+
+    <main class="main-content">
+        <h2 id="collectionType" hidden>Collection Selection</h2>
+
+        <p id="explanation" hidden>explanation</p>
+
+        <p id="important" hidden>important</p>
+
+
+        <div id="destinyIslands" class="container startWorld" hidden>
+            <h3 class="world1">Destiny Islands</h3>
+            <div class="treasureContainer">
+                <div id="gridTitle1" class="color1"><p>Reward</p></div>
+                <div id="gridTitle2" class="color1"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color1"><p>Screenshot</p></div>
+
+                <div id="gridItem">
+                    <p id="item" class="info">Protect Chain</p>
+                </div>
+                <div id="gridElement">
+                    <p id="area" class="info">Cove</p>
+                    <hr>
+                    <p id="location" class="info">In a space near the zipline; you will need to grab the nearby box to reach it.</p>
+                </div>
+                <div id="gridImage"><img class="screenshot" src="images/DIT-sm.webp" alt="destiny islands screenshot"></div>
+            </div>
+        </div>
+
+
+        <div class="container worldId" data-world="traverseTown" hidden>
+            <h3 class="world2">Traverse Town</h3>
+
+            <div class="treasureContainer" hidden>
+                <div id="gridTitle1" class="color2"><p>Reward</p></div>
+                <div id="gridTitle2" class="color2"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color2"><p>Screenshot</p></div>
+                <section id="detailList"></section>
+            </div>
+
+            <div class="trinityContainer" hidden>
+                <div id="gridTitle0" class="color2"><p>Type</p></div>
+                <div id="gridTitle1" class="color2"><p>Reward</p></div>
+                <div id="gridTitle2" class="color2"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color2"><p>Screenshot</p></div>
+                <section id="detailList"></section>
+            </div>
+
+            <div class="puppyContainer" hidden>
+                <div id="gridTitle0" class="color2"><p>Puppies</p></div>
+                <div id="gridTitle1" class="color2"><p>Reward</p></div>
+                <div id="gridTitle2" class="color2"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color2"><p>Screenshot</p></div>
+                <section id="detailList"></section>
+            </div>
+            
+        </div>
+
+        
+        <div class="container worldId" data-world="wonderland" hidden>
+            <h3 class="world3">Wonderland</h3>
+
+            <div class="treasureContainer" hidden>
+                <div id="gridTitle1" class="color3"><p>Reward</p></div>
+                <div id="gridTitle2" class="color3"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color3"><p>Screenshot</p></div>
+                <section id="detailList"></section>
+            </div>
+
+            <div class="trinityContainer" hidden>
+                <div id="gridTitle0" class="color3"><p>Type</p></div>
+                <div id="gridTitle1" class="color3"><p>Reward</p></div>
+                <div id="gridTitle2" class="color3"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color3"><p>Screenshot</p></div>
+                <section id="detailList"></section>
+            </div>
+
+            <div class="puppyContainer" hidden>
+                <div id="gridTitle0" class="color3"><p>Puppies</p></div>
+                <div id="gridTitle1" class="color3"><p>Reward</p></div>
+                <div id="gridTitle2" class="color3"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color3"><p>Screenshot</p></div>
+                <section id="detailList"></section>
+            </div>
+            
+        </div>
+
+        
+        <div class="container worldId" data-world="olympusColiseum" hidden>
+            <h3 class="world4">Olympus Coliseum</h3>
+
+            <div class="treasureContainer">
+                <div id="gridTitle1" class="color4"><p>Reward</p></div>
+                <div id="gridTitle2" class="color4"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color4"><p>Screenshot</p></div>
+                <section id="detailList"></section>
+            </div>
+
+            <div class="trinityContainer" hidden>
+                <div id="gridTitle0" class="color4"><p>Type</p></div>
+                <div id="gridTitle1" class="color4"><p>Reward</p></div>
+                <div id="gridTitle2" class="color4"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color4"><p>Screenshot</p></div>
+                <section id="detailList"></section>
+            </div>
+
+            <div class="puppyContainer" hidden>
+                <div id="gridTitle0" class="color4"><p>Puppies</p></div>
+                <div id="gridTitle1" class="color4"><p>Reward</p></div>
+                <div id="gridTitle2" class="color4"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color4"><p>Screenshot</p></div>
+                <section id="detailList"></section>
+            </div>
+            
+        </div>
+
+        
+        <div class="container worldId" data-world="deepJungle" hidden>
+            <h3 class="world5">Deep Jungle</h3>
+
+            <div class="treasureContainer">
+                <div id="gridTitle1" class="color5"><p>Reward</p></div>
+                <div id="gridTitle2" class="color5"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color5"><p>Screenshot</p></div>
+                <section id="detailList"></section>
+            </div>
+
+            <div class="trinityContainer" hidden>
+                <div id="gridTitle0" class="color5"><p>Type</p></div>
+                <div id="gridTitle1" class="color5"><p>Reward</p></div>
+                <div id="gridTitle2" class="color5"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color5"><p>Screenshot</p></div>
+                <section id="detailList"></section>
+            </div>
+
+            <div class="puppyContainer" hidden>
+                <div id="gridTitle0" class="color5"><p>Puppies</p></div>
+                <div id="gridTitle1" class="color5"><p>Reward</p></div>
+                <div id="gridTitle2" class="color5"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color5"><p>Screenshot</p></div>
+                <section id="detailList"></section>
+            </div>
+            
+        </div>
+
+        
+        <div class="container worldId" data-world="agrabah" hidden>
+            <h3 class="world6">Agrabah</h3>
+
+            <div class="treasureContainer">
+                <div id="gridTitle1" class="color6"><p>Reward</p></div>
+                <div id="gridTitle2" class="color6"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color6"><p>Screenshot</p></div>
+                <section id="detailList"></section>
+            </div>
+
+            <div class="trinityContainer" hidden>
+                <div id="gridTitle0" class="color6"><p>Type</p></div>
+                <div id="gridTitle1" class="color6"><p>Reward</p></div>
+                <div id="gridTitle2" class="color6"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color6"><p>Screenshot</p></div>
+                <section id="detailList"></section>
+            </div>
+
+            <div class="puppyContainer" hidden>
+                <div id="gridTitle0" class="color6"><p>Puppies</p></div>
+                <div id="gridTitle1" class="color6"><p>Reward</p></div>
+                <div id="gridTitle2" class="color6"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color6"><p>Screenshot</p></div>
+                <section id="detailList"></section>
+            </div>
+            
+        </div>
+
+        
+        <div class="container worldId" data-world="monstro" hidden>
+            <h3 class="world7">Monstro</h3>
+
+            <div class="treasureContainer">
+                <div id="gridTitle1" class="color7"><p>Reward</p></div>
+                <div id="gridTitle2" class="color7"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color7"><p>Screenshot</p></div>
+                <section id="detailList"></section>
+            </div>
+
+            <div class="trinityContainer" hidden>
+                <div id="gridTitle0" class="color7"><p>Type</p></div>
+                <div id="gridTitle1" class="color7"><p>Reward</p></div>
+                <div id="gridTitle2" class="color7"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color7"><p>Screenshot</p></div>
+                <section id="detailList"></section>
+            </div>
+
+            <div class="puppyContainer" hidden>
+                <div id="gridTitle0" class="color7"><p>Puppies</p></div>
+                <div id="gridTitle1" class="color7"><p>Reward</p></div>
+                <div id="gridTitle2" class="color7"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color7"><p>Screenshot</p></div>
+                <section id="detailList"></section>
+            </div>
+            
+        </div>
+
+        
+        <div class="container worldAlt" data-world="atlantica" hidden>
+            <h3 class="world8">Atlantica</h3>
+
+            <div class="treasureContainer">
+                <div id="gridTitle1" class="color8"><p>Reward</p></div>
+                <div id="gridTitle2" class="color8"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color8"><p>Screenshot</p></div>
+                <section id="detailList"></section>
+            </div>
+
+            <div class="trinityContainer" hidden>
+                <div id="gridTitle0" class="color8"><p>Type</p></div>
+                <div id="gridTitle1" class="color8"><p>Reward</p></div>
+                <div id="gridTitle2" class="color8"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color8"><p>Screenshot</p></div>
+                <section id="detailList"></section>
+            </div>
+
+        </div>
+
+        
+        <div class="container worldId" data-world="halloweenTown" hidden>
+            <h3 class="world9">Halloween Town</h3>
+
+            <div class="treasureContainer">
+                <div id="gridTitle1" class="color9"><p>Reward</p></div>
+                <div id="gridTitle2" class="color9"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color9"><p>Screenshot</p></div>
+                <section id="detailList"></section>
+            </div>
+
+            <div class="trinityContainer" hidden>
+                <div id="gridTitle0" class="color9"><p>Type</p></div>
+                <div id="gridTitle1" class="color9"><p>Reward</p></div>
+                <div id="gridTitle2" class="color9"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color9"><p>Screenshot</p></div>
+                <section id="detailList"></section>
+            </div>
+
+            <div class="puppyContainer" hidden>
+                <div id="gridTitle0" class="color9"><p>Puppies</p></div>
+                <div id="gridTitle1" class="color9"><p>Reward</p></div>
+                <div id="gridTitle2" class="color9"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color9"><p>Screenshot</p></div>
+                <section id="detailList"></section>
+            </div>
+            
+        </div>
+
+        
+        <div class="container worldId" data-world="neverland" hidden>
+            <h3 class="world10">Neverland</h3>
+
+            <div class="treasureContainer">
+                <div id="gridTitle1" class="color10"><p>Reward</p></div>
+                <div id="gridTitle2" class="color10"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color10"><p>Screenshot</p></div>
+                <section id="detailList"></section>
+            </div>
+
+            <div class="trinityContainer" hidden>
+                <div id="gridTitle0" class="color10"><p>Type</p></div>
+                <div id="gridTitle1" class="color10"><p>Reward</p></div>
+                <div id="gridTitle2" class="color10"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color10"><p>Screenshot</p></div>
+                <section id="detailList"></section>
+            </div>
+
+            <div class="puppyContainer" hidden>
+                <div id="gridTitle0" class="color10"><p>Puppies</p></div>
+                <div id="gridTitle1" class="color10"><p>Reward</p></div>
+                <div id="gridTitle2" class="color10"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color10"><p>Screenshot</p></div>
+                <section id="detailList"></section>
+            </div>
+            
+        </div>
+
+        
+        <div class="container worldId" data-world="hollowBastion" hidden>
+            <h3 class="world11">Hollow Bastion</h3>
+
+            <div class="treasureContainer">
+                <div id="gridTitle1" class="color11"><p>Reward</p></div>
+                <div id="gridTitle2" class="color11"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color11"><p>Screenshot</p></div>
+                <section id="detailList"></section>
+            </div>
+
+            <div class="trinityContainer" hidden>
+                <div id="gridTitle0" class="color11"><p>Type</p></div>
+                <div id="gridTitle1" class="color11"><p>Reward</p></div>
+                <div id="gridTitle2" class="color11"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color11"><p>Screenshot</p></div>
+                <section id="detailList"></section>
+            </div>
+
+            <div class="puppyContainer" hidden>
+                <div id="gridTitle0" class="color11"><p>Puppies</p></div>
+                <div id="gridTitle1" class="color11"><p>Reward</p></div>
+                <div id="gridTitle2" class="color11"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color11"><p>Screenshot</p></div>
+                <section id="detailList"></section>
+            </div>
+            
+        </div>
+
+        
+        <div class="container worldEnd" data-world="endOfTheWorld" hidden>
+            <h3 class="world12">End Of the World</h3>
+
+            <div class="treasureContainer">
+                <div id="gridTitle1" class="color12"><p>Reward</p></div>
+                <div id="gridTitle2" class="color12"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color12"><p>Screenshot</p></div>
+                <section id="detailList"></section>
+            </div>
+
+        </div>
+        
+        
+        <div class="container worldBook" data-world="100AcreWoods" hidden>
+            <h3 class="world13">Hundred Acre Woods</h3>
+
+            <div class="treasureContainer">
+                <div id="gridTitle1" class="color13"><p>Reward</p></div>
+                <div id="gridTitle2" class="color13"><p>Area/Location</p></div>
+                <div id="gridTitle3" class="color13"><p>Screenshot</p></div>
+                <section id="detailList"></section>
+            </div>
+
+        </div>
+
+        <dialog>
+            <img class="preview">
+            <button class="close-viewer">X</button>
+        </dialog>
+    </main>
+
+</body>
+</html>
